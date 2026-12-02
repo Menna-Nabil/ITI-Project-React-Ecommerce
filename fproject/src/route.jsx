@@ -2,10 +2,10 @@ import { Routes, Route, Navigate } from "react-router-dom";
 import Register from "./components/Register/Register";
 import Main_Layout from "./Layout/Main_Layout";
 import Home from "./Pages/Home.jsx";
-import ProductDetails from "./pages/ProductDetails";
-import Cart from "./pages/Cart";
-import Favorites from "./pages/Favorites";
-import Products from "./pages/Products";
+import ProductDetails from "./Pages/ProductDetails";
+import Cart from "./Pages/Cart";
+import Favorites from "./Pages/Favorites";
+import Products from "./Pages/Products";
 import Auth_Layout from "./Layout/Auth_Layout";
 import Login from "./components/Login/Login";
 
