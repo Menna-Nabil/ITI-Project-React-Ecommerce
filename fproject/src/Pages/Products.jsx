@@ -2,7 +2,7 @@ import { useContext } from "react";
 import { ProductContext } from "../Context/ProductContext";
 import { Link } from "react-router-dom";
 import { FaHeart, FaShoppingCart, FaEye } from "react-icons/fa";
-import "../CSS/style.css";
+import "../CSS/Style.css";
 
 function Products() {
   const { products, addToCart, Favoritee } = useContext(ProductContext);
