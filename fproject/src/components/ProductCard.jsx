@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { FaHeart, FaShoppingCart, FaEye } from "react-icons/fa";
-import "../CSS/style.css"; 
+import "../CSS/Style.css"; 
 
 
  function ProductCard({ product, Favoritee, addToCart }) {
